@@ -1,0 +1,1 @@
+Import BinaryClassificationEvaluator from pyspark.ml.evaluation and set its metricName to 'areaUnderROC'.

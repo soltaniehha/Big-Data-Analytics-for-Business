@@ -1,0 +1,2 @@
+roc = summary.roc.toPandas()
+roc.head()

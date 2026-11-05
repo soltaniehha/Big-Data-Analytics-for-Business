@@ -1,0 +1,5 @@
+roc.plot(x='FPR', y='TPR', style='-', legend=False)
+plt.title('ROC Curve')
+plt.ylabel('TPR')
+
+print('Train AUC:', summary.areaUnderROC)

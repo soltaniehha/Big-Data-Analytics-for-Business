@@ -1,0 +1,4 @@
+pr = summary.pr.toPandas()
+pr.plot(x='recall', y='precision', style='-', legend=False)
+plt.title('Precision-Recall Curve')
+plt.ylabel('precision')

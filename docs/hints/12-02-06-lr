@@ -1,0 +1,3 @@
+from pyspark.ml.classification import LogisticRegression
+
+lr = LogisticRegression()

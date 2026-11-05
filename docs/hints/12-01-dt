@@ -1,0 +1,6 @@
+from pyspark.ml.regression import DecisionTreeRegressor
+
+(trainingData, testData) = preparedDF.randomSplit([0.8, 0.2], seed=843)
+
+dt = DecisionTreeRegressor()
+model = dt.fit(trainingData)

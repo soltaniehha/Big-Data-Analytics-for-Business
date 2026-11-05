@@ -1,0 +1,2 @@
+print('Test AUC:', aucEvaluator.evaluate(lrModel.transform(test)))
+print('Train AUC:', summary.areaUnderROC)

@@ -1,0 +1,1 @@
+print("Train AUC:", summary.areaUnderROC)

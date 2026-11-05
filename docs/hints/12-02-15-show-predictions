@@ -1,0 +1,1 @@
+fittedTest.select("label", "prediction", "rawPrediction").show(5, False)

@@ -1,0 +1,1 @@
+`roc` is a pandas DataFrame, so you can call its .plot() method. Put FPR on the x-axis and TPR on the y-axis, as in the classification notebook.

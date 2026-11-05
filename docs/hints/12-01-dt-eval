@@ -1,0 +1,7 @@
+from pyspark.ml.evaluation import RegressionEvaluator
+
+evaluator = RegressionEvaluator(metricName="rmse")
+rmse = evaluator.evaluate(predictions)
+
+print("Root Mean Squared Error (RMSE) on test data = %g" % rmse)
+print(model)

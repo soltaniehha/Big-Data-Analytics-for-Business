@@ -1,0 +1,3 @@
+from pyspark.ml.evaluation import BinaryClassificationEvaluator
+
+aucEvaluator = BinaryClassificationEvaluator(metricName='areaUnderROC')

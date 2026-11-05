@@ -1,0 +1,1 @@
+Call the evaluator's evaluate() method on a DataFrame with predictions for the test set. Compare it with the train AUC from `summary`.

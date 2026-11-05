@@ -7,4 +7,4 @@ df = spark.read.format("csv")\
 df.cache()
 df.show(1)
 df.printSchema()
-print("This datasets consists of {} rows.".format(df.count()))
+print("This dataset consists of {} rows.".format(df.count()))

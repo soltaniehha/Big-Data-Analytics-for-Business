@@ -1,0 +1,1 @@
+preparedDF.select('features', 'label').show(2, False)

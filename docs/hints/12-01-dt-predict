@@ -1,0 +1,2 @@
+predictions = model.transform(testData)
+predictions.select("prediction", "label", "features").show(5)

@@ -1,0 +1,1 @@
+`summary.pr` works like `summary.roc`: convert it to pandas, then plot recall on the x-axis and precision on the y-axis.

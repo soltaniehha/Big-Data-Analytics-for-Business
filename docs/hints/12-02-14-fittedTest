@@ -1,0 +1,1 @@
+fittedTest = lrModel.transform(test)

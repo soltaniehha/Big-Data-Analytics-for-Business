@@ -1,0 +1,1 @@
+`lrModel` has coefficients and intercept. `lrModel.summary` has rootMeanSquaredError, r2, and totalIterations.

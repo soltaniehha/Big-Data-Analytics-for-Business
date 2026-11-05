@@ -1,0 +1,2 @@
+train, test = preparedDF.randomSplit([0.7, 0.3], seed = 843)
+test.show(1)
