@@ -1,0 +1,4 @@
+# Versions tested together in November 2026. torch is installed separately in the Dockerfile (CPU build).
+transformers~=5.24
+huggingface-hub~=2.4
+pandas~=3.1
